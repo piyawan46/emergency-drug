@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Drug Guide</title>
+
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+.header {
+  background: #d32f2f;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.container {
+  padding: 10px;
+}
+
+.card {
+  background: white;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h3 {
+  margin: 0;
+  color: #d32f2f;
+}
+
+.section {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+}
+
+.summary {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff3e0;
+  padding: 10px;
+  font-size: 13px;
+  border-top: 2px solid orange;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">🚑 Emergency Drug One Page</div>
+
+<div class="container">
+
+<!-- 1. Adrenaline -->
+<div class="card">
+<h3>💊 Adrenaline</h3>
+<div class="section"><b>Indication:</b> CPR, Anaphylaxis</div>
+<div class="section"><b>Dose:</b> CPR: 1 mg IV | Ana: 0.3–0.5 mg IM</div>
+<div class="section"><b>Concentration:</b> 1:1000 (IM), 1:10,000 (IV)</div>
+<div class="section"><b>Dilution:</b> 1 ml + NSS 9 ml</div>
+<div class="section"><b>Route:</b> IV push / IM</div>
+<div class="section alert">⚠️ ห้ามใช้ 1:1000 IV</div>
+</div>
+
+<!-- 2. Atropine -->
+<div class="card">
+<h3>💊 Atropine</h3>
+<div class="section"><b>Indication:</b> Bradycardia</div>
+<div class="section"><b>Dose:</b> 0.5 mg IV ทุก 3–5 นาที (max 3 mg)</div>
+<div class="section"><b>Dilution:</b> ไม่ต้องเจือจาง</div>
+<div class="section"><b>Route:</b> IV push</div>
+<div class="section alert">⚠️ ห้ามให้ < 0.5 mg (เสี่ยง bradycardia แย่ลง)</div>
+</div>
+
+<!-- 3. Dopamine -->
+<div class="card">
+<h3>💊 Dopamine</h3>
+<div class="section"><b>Indication:</b> Shock, hypotension</div>
+<div class="section"><b>Dose:</b> 5–20 mcg/kg/min</div>
+<div class="section"><b>Dilution:</b> 250 mg + NSS 250 ml</div>
+<div class="section"><b>Route:</b> IV infusion</div>
+<div class="section alert">⚠️ ควรใช้ infusion pump</div>
+</div>
+
+<!-- 4. Noradrenaline -->
+<div class="card">
+<h3>💊 Noradrenaline</h3>
+<div class="section"><b>Indication:</b> Septic shock</div>
+<div class="section"><b>Dose:</b> 0.05–1 mcg/kg/min</div>
+<div class="section"><b>Dilution:</b> 4 mg + D5W 250 ml</div>
+<div class="section"><b>Route:</b> IV infusion</div>
+<div class="section alert">⚠️ ระวัง extravasation</div>
+</div>
+
+<!-- 5. Dextrose 50% -->
+<div class="card">
+<h3>💊 Dextrose 50%</h3>
+<div class="section"><b>Indication:</b> Hypoglycemia</div>
+<div class="section"><b>Dose:</b> 25 g (50 ml)</div>
+<div class="section"><b>Dilution:</b> ไม่ต้องเจือจาง</div>
+<div class="section"><b>Route:</b> IV push</div>
+<div class="section alert">⚠️ ระวัง phlebitis</div>
+</div>
+
+</div>
+
+<div class="summary">
+⚡ CPR → Adrenaline 1 mg IV | Brady → Atropine 0.5 mg | Shock → Dopamine/Norad  
+✔ ตรวจ dose ✔ ตรวจ route ✔ ระวัง HAD
+</div>
+
+</body>
+</html>
